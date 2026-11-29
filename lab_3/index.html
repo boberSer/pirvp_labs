@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Арканоид</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+<section id="startDisplay" class="start flex">
+    <div>
+        <h2>Арканоид - Игра а не жизн</h2>
+        <form id="startForm">
+            <label>
+                <input id="startInput" type="text" placeholder="Ваш логин">
+            </label>
+            <button id="startBTN" type="submit" disabled>Начать игру</button>
+        </form>
+        <div>
+            <button onclick="disableSound()" type="submit">Отключить звук</button>
+            <button onclick="enableSound()" type="submit">Включить звук</button>
+            <div id="sound">Звук включен!</div>
+        </div>
+    </div>
+</section>
+<section id="game" class="game none">
+    <div class="flex game-header">
+        <div>Таймер <span class="timer" id="timer">05:00</span></div>
+        <div>Счетчик <span class="counts" id="counts">0</span></div>
+        <div>Имя пользователя: <span class="username" id="username">username</span></div>
+        <button onclick="pauseGame()" type="submit">Пауза</button>
+    </div>
+    <div id="gameField" class="game-field">
+        <div id="gameGrid" class="game-grid">
+
+        </div>
+
+    </div>
+</section>
+<section id="end" class="end none">
+    <table id="leaderboard">
+        <tbody>
+        <tr>
+            <td>Место</td>
+            <td>Имя</td>
+            <td>Очки</td>
+            <td>Оставшееся время</td>
+        </tr>
+        </tbody>
+    </table>
+    <button onclick="resetGame()" type="submit">ПЕРЕЗАПУСК</button>
+</section>
+</body>
+</html>

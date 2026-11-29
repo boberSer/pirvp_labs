@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.none {
+    display: none;
+}
+
+.flex {
+    display: flex;
+}
+
+.grid {
+    display: grid;
+}
+
+.start {
+    width: 100%;
+    height: 100vh;
+    background-color: #b6b6b6;
+    justify-content: center;
+    align-items: center;
+}
+
+.start > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#startForm {
+    display: flex;
+    gap: 10px;
+}
+
+#startInput,
+#startBTN {
+    padding: 8px 14px;
+    font-size: 16px;
+    border: 1px solid #888;
+    border-radius: 6px;
+}
+
+#startBTN {
+    cursor: pointer;
+    background-color: white;
+}
+
+#startBTN:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: #603c3c;
+    height: 100vh;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 80px);
+    grid-template-rows: repeat(4, 40px);
+}
+
+.brick {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+}
+
+.color-1 {
+    background-color: #296319;
+}
+.color-2 {
+    background-color: #22228e;
+}
+.color-3 {
+    background-color: #1f9f88;
+}
+.color-4 {
+    background-color: #811c1c;
+}
+
+.game-header {
+    gap: 16px;
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+}
+
+.game-field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 400px;
+    background-color: #b6b6b6;
+    border: 8px solid #622d9a;
+    border-radius: 10px;
+}
+
+.ball {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+    bottom: 4px
+}
+
+.ball-trail {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: rgba(255, 0, 0, 0.35);
+    pointer-events: none;
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+.player {
+    position: absolute;
+    width: 160px;
+    height: 4px;
+    background-color: black;
+    bottom: 0;
+}
+
+.end {
+    width: 100%;
+    height: 100vh;
+    background-image: url("gifs/freddy-fazbear-plush-dancing.gif");
+    background-size: 10%;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#leaderboard {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+#leaderboard td {
+    padding: 10px 16px;
+    border: 1px solid #d6d6d6;
+    text-align: center;
+}
+
+#sound {
+    font-size: 34px;
+    font-weight: bold;
+    background-color: #3b201e;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 10px;
+}
