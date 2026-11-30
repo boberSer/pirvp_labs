@@ -57,8 +57,12 @@ let time = {
     s1: 0,
     s2: 0,
 }
+let timerId = null;
+
 const startTimer = () => {
-    setInterval(() => {
+    clearInterval(timerId);
+    timer.innerHTML = `${time.m1}${time.m2}:${time.s1}${time.s2}`;
+    timerId = setInterval(() => {
         if (ended || paused || isTester) return
         time.s2--
         if (time.s2 < 0) {
@@ -213,6 +217,8 @@ const moveBall = () => {
 
 const endGame = () => {
     ended = true;
+    clearInterval(timerId);
+    timerId = null;
     breakBrick.pause()
     endSound.play();
     game.classList.remove("flex");
